@@ -1,0 +1,358 @@
+* {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f3f3f3;
+            min-height: 100vh;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+
+            padding: 30px;
+        }
+
+        .todo-container {
+            width: 100%;
+            max-width: 1050px;
+            min-height: 650px;
+
+            background: white;
+
+            border-radius: 20px;
+
+            padding: 70px;
+
+            box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+
+            display: flex;
+            justify-content: center;
+        }
+
+        .todo-content {
+            width: 100%;
+            max-width: 500px;
+        }
+
+
+        h1 {
+            font-size: 28px;
+            color: #444;
+            margin-bottom: 25px;
+        }
+
+
+        .input-container {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 20px;
+        }
+
+        #taskInput {
+            flex: 1;
+
+            border: none;
+            border-bottom: 2px solid #999;
+
+            padding: 12px 5px;
+
+            font-size: 16px;
+
+            outline: none;
+        }
+
+        #taskInput:focus {
+            border-bottom-color: #444;
+        }
+
+        #addButton {
+            width: 40px;
+            height: 40px;
+
+            border: none;
+            border-radius: 10px;
+
+            background: #555;
+            color: white;
+
+            font-size: 25px;
+
+            cursor: pointer;
+
+            transition: 0.2s;
+        }
+
+        #addButton:hover {
+            background: #333;
+            transform: scale(1.05);
+        }
+
+
+        #readAllButton {
+            width: 100%;
+
+            padding: 10px;
+
+            margin-bottom: 15px;
+
+            border: none;
+            border-radius: 8px;
+
+            background: #eee;
+
+            color: #444;
+
+            cursor: pointer;
+
+            font-size: 14px;
+        }
+
+        #readAllButton:hover {
+            background: #ddd;
+        }
+
+
+        #taskList {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+
+        .task {
+            min-height: 50px;
+
+            border: 1px solid #bbb;
+
+            border-radius: 12px;
+
+            padding: 12px 15px;
+
+            display: flex;
+            align-items: center;
+
+            gap: 10px;
+        }
+
+        .task-checkbox {
+            width: 18px;
+            height: 18px;
+
+            cursor: pointer;
+        }
+
+        .task-text {
+            flex: 1;
+
+            font-size: 15px;
+
+            color: #333;
+
+            word-break: break-word;
+        }
+
+
+        .task.completed .task-text {
+            text-decoration: line-through;
+
+            color: #888;
+        }
+
+
+        .delete-button {
+            border: none;
+
+            background: transparent;
+
+            color: #333;
+
+            font-size: 20px;
+
+            cursor: pointer;
+
+            padding: 3px 5px;
+        }
+
+        .delete-button:hover {
+            color: red;
+        }
+
+
+        .task-info {
+            margin-top: 20px;
+
+            font-style: italic;
+
+            font-weight: bold;
+
+            color: #444;
+        }
+
+        .quote {
+            margin-top: 15px;
+
+            color: #999;
+
+            font-style: italic;
+
+            line-height: 1.5;
+        }
+
+
+        .empty-message {
+            text-align: center;
+
+            color: #999;
+
+            padding: 20px;
+        }
+
+
+        @media (max-width: 600px) {
+
+            body {
+                padding: 15px;
+            }
+
+            .todo-container {
+                padding: 35px 20px;
+
+                min-height: 600px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .task {
+                padding: 10px;
+            }
+
+            .task-text {
+                font-size: 14px;
+            }
+        }
+
+/*Dark Mode*/
+
+body {
+    background: #f3f3f3;
+    color: #333;
+
+    transition: 0.3s;
+}
+
+.todo-container {
+    background: white;
+
+    transition: 0.3s;
+}
+
+body.dark {
+    background: #181818;
+    color: white;
+}
+
+body.dark .todo-container {
+    background: #242424;
+}
+
+body.dark h1 {
+    color: white;
+}
+
+body.dark #taskInput {
+    background: transparent;
+    color: white;
+    border-bottom-color: #777;
+}
+
+body.dark #taskInput::placeholder {
+    color: #aaa;
+}
+
+body.dark .task {
+    border-color: #555;
+}
+
+body.dark .task-text {
+    color: white;
+}
+
+body.dark .delete-button {
+    color: white;
+}
+
+body.dark .task-info {
+    color: white;
+}
+
+body.dark .quote {
+    color: #aaa;
+}
+
+body.dark #readAllButton {
+    background: #333;
+    color: white;
+}
+
+body.dark #darkModeButton {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #ffffff;
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+#darkModeButton {
+    position: fixed;
+
+    top: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #000000;
+    color: white;
+
+    font-size: 24px;
+
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition: 0.3s;
+}
+
+#darkModeButton:hover {
+    transform: scale(1.1);
+}
+

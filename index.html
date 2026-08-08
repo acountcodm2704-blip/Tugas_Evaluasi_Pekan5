@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Todo List</title>
+<link rel="stylesheet" href="index.css">
+    
+</head>
+
+<body>
+    
+    <button id="darkModeButton">🌙</button>
+
+    <div class="todo-container">
+
+        <main class="todo-content">
+
+            <h1>Your To Do List</h1>
+
+            
+            <div class="input-container">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Add new task"
+                >
+
+                <button id="addButton">
+                    +
+                </button>
+
+            </div>
+
+
+            
+            <button id="readAllButton">
+                Tampilkan Semua
+            </button>
+
+
+        
+            <div id="taskList"></div>
+
+
+        
+            <p class="task-info">
+                Your remaining todos :
+                <span id="remainingCount">0</span>
+            </p>
+
+
+            
+            <p class="quote">
+               "Kesuksesan biasanya datang kepada mereka yang terlalu sibuk untuk mencarinya." — Henry David Thoreau
+            </p>
+
+        </main>
+
+    </div>
+
+
+    <script src="index.js"> </script>
+
+</body>
+</html>
